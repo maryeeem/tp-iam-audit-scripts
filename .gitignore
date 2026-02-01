@@ -1,0 +1,19 @@
+# Fichiers de logs
+*.log
+logs/
+
+# Fichiers temporaires
+*.tmp
+*.swp
+*~
+
+# Credentials (CRITIQUE - ne jamais committer)
+*.key
+*.pem
+*token*
+*password*
+credentials.txt
+
+# Outputs
+output/
+reports/
